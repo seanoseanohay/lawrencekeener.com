@@ -7,176 +7,127 @@
   <meta name="description" content="Lawrence Keener. Senior software engineer. Identity, access, and infrastructure." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="architrave">
-    <nav class="nav">
-      <a class="wordmark" href="/">LK <span>/</span> KEENER</a>
-      <div class="nav-links">
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="Lawrence_Keener.pdf">Resume</a>
-        <a href="mailto:lawrencekeener@gmail.com">Email</a>
-        <a href="https://github.com/seanoseanohay">GitHub</a>
-      </div>
+  <header>
+    <a class="name" href="/">Lawrence Keener</a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="Lawrence_Keener.pdf">Resume</a>
+      <a href="https://github.com/seanoseanohay">GitHub</a>
+      <a href="mailto:lawrencekeener@gmail.com">Email</a>
     </nav>
   </header>
 
-  <section class="hero">
-    <div class="porph">
-      <div class="inner">
-        <p class="label">Selected work / 2011—present</p>
-        <h1>Senior software engineer. <em>Identity and access.</em></h1>
-        <p class="lede">
-          I am Lawrence Keener. I build identity, access, and delivery systems:
-          SAML and air-gap install at Replicated, an MCP gateway with Ian Zepp,
-          OAuth2 at Amazon. Active TS/SCI with Full Scope Polygraph.
-        </p>
-        <p class="scroll-note">Scroll to begin ↓</p>
-      </div>
-    </div>
-    <div class="tablet">
-      <div class="inner">
-        <p class="label">What this is</p>
-        <p class="aside">
-          Case studies of the work, then the employment record. The PDF is the
-          résumé. This page is the longer cut.
-        </p>
-        <p class="status"><span class="sq"></span> Currently at Replicated</p>
-        <div class="btns">
-          <a class="btn fill" href="Lawrence_Keener.pdf">Resume</a>
-          <a class="btn out" href="https://github.com/seanoseanohay">GitHub</a>
-          <a class="btn out" href="mailto:lawrencekeener@gmail.com">Email</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <p class="intro">
+    Senior software engineer. Identity, access, and infrastructure.
+    Currently at Replicated. Active TS/SCI with Full Scope Polygraph.
+  </p>
 
-  <section class="course" id="work">
-    <div class="head">
-      <p class="label">Case studies</p>
-      <h2 class="ct">Selected work.</h2>
-      <p>Five pieces. Identity-aware gateways, air-gap delivery, Kubernetes, on-device PHI, OAuth2.</p>
-    </div>
+  <section id="work">
+    <h2 class="sec">Work</h2>
 
-    <ol class="studies">
-      <li>
-        <p class="num">I · MCP</p>
+    <article>
+      <div class="row">
         <h3>Cephi</h3>
-        <p class="with">With <a href="https://ianzepp.dev/">Ian Zepp</a> · 2026</p>
-        <p>
-          We built an identity-aware gateway in front of MCP servers. Authenticate
-          the caller, decide which agent may invoke which tool, inspect the call,
-          write an audit chain. Fortress sat on the wire. Scath scanned servers
-          before they were attached. Working architecture and prototype.
-        </p>
-        <p class="chips"><span>RBAC</span><span>Audit</span><span>MCP</span></p>
-      </li>
-      <li>
-        <p class="num">II · Product</p>
+        <span>2026</span>
+      </div>
+      <p class="meta">With <a href="https://ianzepp.dev/">Ian Zepp</a></p>
+      <p>An identity-aware gateway in front of MCP servers: who can call which tool, then an audit trail of the call. Fortress inspected traffic. Scath scanned servers before they were attached. Prototype, not a live product.</p>
+    </article>
+
+    <article>
+      <div class="row">
         <h3>Enterprise Portal</h3>
-        <p class="with">Replicated · 2026</p>
-        <p>
-          Customer control plane for installing and upgrading software into
-          air-gapped Kubernetes clusters. Took the product from alpha/beta to GA:
-          KOTS and kURL install, SAML and authorization, instance identity,
-          channel-scoped content, proxy-registry egress tracking as a billed feature.
-        </p>
-        <p class="chips"><span>SAML</span><span>Air-gap</span><span>KOTS</span></p>
-      </li>
-      <li>
-        <p class="num">III · Upstream</p>
+        <span>2026</span>
+      </div>
+      <p class="meta">Replicated</p>
+      <p>Air-gap install and upgrade for Kubernetes clusters. Took the product from alpha to GA: KOTS and kURL, SAML and authorization, instance identity, proxy-registry egress tracking as a billed feature.</p>
+    </article>
+
+    <article>
+      <div class="row">
         <h3 class="code">k0s</h3>
-        <p class="with">CNCF · nominated reviewer · 2026</p>
-        <p>
-          Open-source Kubernetes distribution. JSON Schema for the cluster spec,
-          and a kube-router boot fix when kube-proxy is off. Nominated to the
-          reviewer roster; that merge is pending.
-        </p>
-        <p class="chips"><span>Kubernetes</span><span>JSON Schema</span></p>
-      </li>
-      <li>
-        <p class="num">IV · Product</p>
+        <span>2026</span>
+      </div>
+      <p class="meta">Upstream · nominated reviewer</p>
+      <p>Open-source Kubernetes distribution. JSON Schema for the cluster spec, kube-router boot when kube-proxy is off.</p>
+    </article>
+
+    <article>
+      <div class="row">
         <h3>SessionWeaver</h3>
-        <p class="with">Mac app · 2025</p>
-        <p>
-          Therapy sessions stay on the machine. On-device transcription and
-          clinical drafts, SQLCipher at rest, an audit log of PHI access. The
-          clinical path does not call a cloud model.
-        </p>
-        <p class="chips"><span>PHI</span><span>On-device</span><span>Audit</span></p>
-      </li>
-      <li>
-        <p class="num">V · Platform</p>
+        <span>2025</span>
+      </div>
+      <p class="meta">Mac app</p>
+      <p>Therapy transcripts stay on the machine. On-device models, SQLCipher, an audit log of PHI access. The clinical path does not call a cloud model.</p>
+    </article>
+
+    <article>
+      <div class="row">
         <h3>OAuth2</h3>
-        <p class="with">Amazon · 2022—2024</p>
-        <p>
-          Server-side OAuth2 used across Amazon’s application portfolio: who may
-          obtain a token, for which app, under which grant. Closed a defect that
-          prevented six-figure annual loss and reduced AWS spend.
-        </p>
-        <p class="chips"><span>OAuth2</span><span>Identity</span></p>
-      </li>
-    </ol>
+        <span>2022–2024</span>
+      </div>
+      <p class="meta">Amazon</p>
+      <p>Server-side OAuth2 used across the application portfolio. Closed a defect that prevented six-figure annual loss and reduced AWS spend.</p>
+    </article>
   </section>
 
-  <section class="course" id="experience">
-    <div class="head">
-      <p class="label">Employment</p>
-      <h2 class="ct">The record.</h2>
-      <p>From the résumé. Roles, dates, and what shipped.</p>
-    </div>
+  <section id="experience">
+    <h2 class="sec">Experience</h2>
 
-    <div class="jobs">
-      <article>
-        <p class="when">May 2026 — Present</p>
+    <article class="job">
+      <div class="row">
         <h3>Replicated <em>Software Engineer, AI</em></h3>
-        <ul>
-          <li>Enterprise Portal from alpha/beta to GA, including KOTS and kURL install, upgrade, and air-gap flows.</li>
-          <li>Proxy-registry egress tracking and threshold alerts, ungated as a billed production feature.</li>
-          <li>SAML domain-allowlist, channel-scoped content, instance identity, public endpoint rate limits.</li>
-          <li>Nominated as a k0s reviewer; upstream JSON Schema and kube-router boot when kube-proxy is off.</li>
-        </ul>
-      </article>
-      <article>
-        <p class="when">2022 — 2024</p>
-        <h3>Amazon <em>Software Development Engineer II</em></h3>
-        <ul>
-          <li>Designed the server-side OAuth2 platform securing access across Amazon’s application portfolio.</li>
-          <li>Fixed a defect that prevented $100K+ in annual losses; reduced AWS spend 10–20%.</li>
-        </ul>
-      </article>
-      <article>
-        <p class="when">2015 — 2022, 2024 — 2026</p>
+        <span>May 2026 – Present</span>
+      </div>
+      <ul>
+        <li>Enterprise Portal from alpha/beta to GA, including KOTS and kURL install, upgrade, and air-gap flows.</li>
+        <li>Proxy-registry egress tracking and threshold alerts, ungated as a billed production feature.</li>
+        <li>SAML domain-allowlist, channel-scoped content, instance identity, public endpoint rate limits.</li>
+        <li>Nominated as a k0s reviewer; upstream JSON Schema and kube-router boot when kube-proxy is off.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="row">
+        <h3>Amazon <em>SDE II</em></h3>
+        <span>2022 – 2024</span>
+      </div>
+      <ul>
+        <li>Designed the server-side OAuth2 platform securing access across Amazon’s application portfolio.</li>
+        <li>Fixed a defect that prevented $100K+ in annual losses; reduced AWS spend 10–20%.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="row">
         <h3>MRSL <em>Senior Software Engineer</em></h3>
-        <ul>
-          <li>SLURM / Grafana / Prometheus telemetry; 10× GitLab ingestion; OOM and drain states.</li>
-          <li>Anomaly-detection pipelines and a modular ASN.1 parser in Python/C++; mentored juniors.</li>
-        </ul>
-      </article>
-      <article>
-        <p class="when">2011 — 2022</p>
-        <h3>Keener Apps <em>Founder &amp; Lead Developer</em></h3>
-        <ul>
-          <li>10+ Android apps (LibGDX/Java), 50,000+ downloads; educational iOS games in Swift.</li>
-        </ul>
-      </article>
-    </div>
+        <span>2015 – 2022, 2024 – 2026</span>
+      </div>
+      <ul>
+        <li>SLURM / Grafana / Prometheus telemetry; 10× GitLab ingestion; OOM and drain states.</li>
+        <li>Anomaly-detection pipelines and a modular ASN.1 parser in Python/C++; mentored juniors.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="row">
+        <h3>Keener Apps <em>Founder</em></h3>
+        <span>2011 – 2022</span>
+      </div>
+      <ul>
+        <li>10+ Android apps (LibGDX/Java), 50,000+ downloads; educational iOS games in Swift.</li>
+      </ul>
+    </article>
   </section>
 
-  <section class="course foot">
-    <div class="edu">
-      <p class="label">Education</p>
-      <p><strong>M.S., Computer Science</strong>, Naval Postgraduate School, 2015. Outstanding Thesis Award: Evaluating the Generality and Limits of Blind Return-Oriented Programming Attacks.</p>
-      <p><strong>B.S., Computer Science</strong>, CSU Monterey Bay, 2011.</p>
-    </div>
-    <div class="edu">
-      <p class="label">Stack</p>
-      <p>Go, TypeScript, Python, Java, JavaScript (React), C/C++, SQL. Kubernetes, Helm, KOTS, kURL, AWS, Docker, SAML, OAuth2, Grafana, Prometheus.</p>
-      <p class="dim">Active TS/SCI with Full Scope Polygraph.</p>
-    </div>
-  </section>
+  <footer>
+    <p><strong>M.S. Computer Science</strong>, Naval Postgraduate School, 2015. Outstanding Thesis Award: Evaluating the Generality and Limits of Blind Return-Oriented Programming Attacks. <strong>B.S. Computer Science</strong>, CSU Monterey Bay, 2011.</p>
+    <p>Go, TypeScript, Python, Java, React, C/C++, SQL. Kubernetes, Helm, KOTS, kURL, AWS, SAML, OAuth2.</p>
+  </footer>
 </body>
 </html>
