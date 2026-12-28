@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lawrence Keener</title>
+  <meta name="description" content="Lawrence Keener — Senior Software Engineer. Identity, infrastructure, and security systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="mast">
+    <p class="kicker">Selected work</p>
+    <h1>Lawrence Keener</h1>
+    <p class="lede">Senior software engineer. Identity, access, and the audit trail that follows.</p>
+    <p class="meta">
+      <a href="mailto:lawrencekeener@gmail.com">lawrencekeener@gmail.com</a>
+      <span class="dot" aria-hidden="true">·</span>
+      <a href="https://github.com/seanoseanohay">github.com/seanoseanohay</a>
+    </p>
+  </header>
+
+  <main>
+    <article id="cephi" class="work">
+      <p class="index">01</p>
+      <div class="work-body">
+        <h2>Cephi</h2>
+        <p class="with">
+          Built with <a href="https://github.com/ianzepp">Ian Zepp</a>
+          <span class="year">2026</span>
+        </p>
+        <p>
+          We built an identity-aware gateway in front of MCP servers. The job was simple to state:
+          who is allowed to call which tool, then write an audit trail of every call.
+        </p>
+        <p>
+          The control plane authenticated the caller and enforced RBAC. Fortress sat on the wire,
+          inspected MCP traffic, applied policy, and recorded the call. Scath scanned servers before
+          they were attached. We treated the agent like any other untrusted client: a curated surface,
+          not a raw pipe to every tool.
+        </p>
+        <p class="note">Working architecture and prototype. Not a production SaaS.</p>
+      </div>
+    </article>
+
+    <article id="sessionweaver" class="work">
+      <p class="index">02</p>
+      <div class="work-body">
+        <h2>SessionWeaver</h2>
+        <p class="with">Keener Apps <span class="year">2025</span></p>
+        <p>
+          A Mac app for therapists: session audio stays on the machine. On-device transcription and
+          clinical draft summaries, SQLCipher at rest, and an audit log of PHI access. Nothing in
+          the clinical path is sent to a cloud model.
+        </p>
+      </div>
+    </article>
+
+    <article id="replicated" class="work">
+      <p class="index">03</p>
+      <div class="work-body">
+        <h2>Replicated</h2>
+        <p class="with">Software Engineer, AI <span class="year">2026–present</span></p>
+        <p>
+          Enterprise Portal: air-gap install and upgrade, SAML and authorization, and the path from
+          alpha to GA. Upstream k0s work (JSON Schema, kube-router boot when kube-proxy is off);
+          nominated as a reviewer.
+        </p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>Active TS/SCI with Full Scope Polygraph. M.S. Computer Science, Naval Postgraduate School.</p>
+    <p class="small">This site is a record of work, not a product catalog.</p>
+  </footer>
+</body>
+</html>
