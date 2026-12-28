@@ -3,79 +3,122 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lawrence Keener</title>
-  <meta name="description" content="Lawrence Keener — Senior Software Engineer. Identity, infrastructure, and security systems." />
+  <title>Lawrence Keener — Senior Software Engineer</title>
+  <meta name="description" content="Lawrence Keener, Senior Software Engineer. Identity, infrastructure, and security systems. Active TS/SCI with Full Scope Polygraph." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-  <header class="mast">
-    <p class="kicker">Selected work</p>
-    <h1>Lawrence Keener</h1>
-    <p class="lede">Senior software engineer. Identity, access, and the audit trail that follows.</p>
-    <p class="meta">
-      <a href="mailto:lawrencekeener@gmail.com">lawrencekeener@gmail.com</a>
-      <span class="dot" aria-hidden="true">·</span>
-      <a href="https://github.com/seanoseanohay">github.com/seanoseanohay</a>
+  <div class="page">
+    <header>
+      <div class="who">
+        <h1>Lawrence Keener</h1>
+        <p class="title">Senior Software Engineer</p>
+        <p class="clearance">Active TS/SCI + Full Scope Polygraph</p>
+      </div>
+      <ul class="contact">
+        <li><a href="mailto:lawrencekeener@gmail.com">lawrencekeener@gmail.com</a></li>
+        <li><a href="tel:+18315789400">(831) 578-9400</a></li>
+        <li><a href="https://github.com/seanoseanohay">github.com/seanoseanohay</a></li>
+        <li><a href="Lawrence_Keener.pdf">Download PDF</a></li>
+      </ul>
+    </header>
+
+    <p class="summary">
+      Fifteen years building identity, infrastructure, and security systems: Kubernetes application
+      delivery at Replicated, an MCP security gateway with Ian Zepp, and OAuth2 and HPC telemetry
+      at Amazon and MRSL.
     </p>
-  </header>
 
-  <main>
-    <article id="cephi" class="work">
-      <p class="index">01</p>
-      <div class="work-body">
-        <h2>Cephi</h2>
-        <p class="with">
-          Built with <a href="https://github.com/ianzepp">Ian Zepp</a>
-          <span class="year">2026</span>
-        </p>
-        <p>
-          We built an identity-aware gateway in front of MCP servers. The job was simple to state:
-          who is allowed to call which tool, then write an audit trail of every call.
-        </p>
-        <p>
-          The control plane authenticated the caller and enforced RBAC. Fortress sat on the wire,
-          inspected MCP traffic, applied policy, and recorded the call. Scath scanned servers before
-          they were attached. We treated the agent like any other untrusted client: a curated surface,
-          not a raw pipe to every tool.
-        </p>
-        <p class="note">Working architecture and prototype. Not a production SaaS.</p>
+    <section>
+      <h2>Experience</h2>
+
+      <article>
+        <div class="job-head">
+          <h3>Replicated <span>Software Engineer, AI</span></h3>
+          <p class="dates">May 2026 – Present</p>
+        </div>
+        <ul>
+          <li>Took Enterprise Portal from alpha/beta to GA, including KOTS and kURL install, upgrade, and air-gap flows.</li>
+          <li>Shipped proxy-registry egress tracking and threshold alerts; ungated it as a billed production feature.</li>
+          <li>Closed SAML domain-allowlist, channel-scoped content, instance identity, and public endpoint rate limits.</li>
+          <li>Nominated as a k0s reviewer; upstream JSON Schema and kube-router boot fix when kube-proxy is off.</li>
+        </ul>
+      </article>
+
+      <article id="cephi">
+        <div class="job-head">
+          <h3>Cephi <span>with <a href="https://github.com/ianzepp">Ian Zepp</a></span></h3>
+          <p class="dates">2026</p>
+        </div>
+        <ul>
+          <li>We built an identity-aware gateway in front of MCP servers: who can call which tool, then an audit trail of every call.</li>
+          <li>Control plane: authentication and RBAC. Fortress inspected MCP traffic, applied policy, and recorded the call. Scath scanned servers before they were attached.</li>
+          <li>Working architecture and prototype — not a production SaaS.</li>
+        </ul>
+      </article>
+
+      <article>
+        <div class="job-head">
+          <h3>Amazon <span>Software Development Engineer II</span></h3>
+          <p class="dates">2022 – 2024</p>
+        </div>
+        <ul>
+          <li>Designed the server-side OAuth2 platform securing access across Amazon’s application portfolio.</li>
+          <li>Fixed a defect that prevented $100K+ in annual losses; reduced AWS spend 10–20%.</li>
+        </ul>
+      </article>
+
+      <article>
+        <div class="job-head">
+          <h3>MRSL <span>Senior Software Engineer</span></h3>
+          <p class="dates">2015 – 2022, 2024 – 2026</p>
+        </div>
+        <ul>
+          <li>Built SLURM / Grafana / Prometheus telemetry; 10× GitLab ingestion; resolved OOM and drain states.</li>
+          <li>Built anomaly-detection pipelines and a modular ASN.1 parser in Python/C++; mentored juniors.</li>
+        </ul>
+      </article>
+
+      <article>
+        <div class="job-head">
+          <h3>Keener Apps <span>Founder &amp; Lead Developer</span></h3>
+          <p class="dates">2011 – 2022</p>
+        </div>
+        <ul>
+          <li>Published 10+ Android apps (LibGDX/Java), 50,000+ downloads; educational iOS games in Swift.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Selected product</h2>
+      <article>
+        <div class="job-head">
+          <h3>SessionWeaver</h3>
+          <p class="dates">2025</p>
+        </div>
+        <ul>
+          <li>Mac app for therapists: on-device transcription and clinical drafts, SQLCipher at rest, PHI access audit. Clinical path does not call a cloud model.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="split">
+      <div>
+        <h2>Education</h2>
+        <p><strong>M.S., Computer Science</strong>, Naval Postgraduate School, 2015<br />
+          Outstanding Thesis Award: Evaluating the Generality and Limits of Blind Return-Oriented Programming Attacks</p>
+        <p><strong>B.S., Computer Science</strong>, CSU Monterey Bay, 2011</p>
       </div>
-    </article>
-
-    <article id="sessionweaver" class="work">
-      <p class="index">02</p>
-      <div class="work-body">
-        <h2>SessionWeaver</h2>
-        <p class="with">Keener Apps <span class="year">2025</span></p>
-        <p>
-          A Mac app for therapists: session audio stays on the machine. On-device transcription and
-          clinical draft summaries, SQLCipher at rest, and an audit log of PHI access. Nothing in
-          the clinical path is sent to a cloud model.
-        </p>
+      <div>
+        <h2>Skills</h2>
+        <p><strong>Languages.</strong> Go, TypeScript, Python, Java, JavaScript (React), C/C++, SQL</p>
+        <p><strong>Infrastructure.</strong> Kubernetes, Helm, KOTS, kURL, AWS, Docker, SAML, OAuth2, Grafana, Prometheus</p>
       </div>
-    </article>
-
-    <article id="replicated" class="work">
-      <p class="index">03</p>
-      <div class="work-body">
-        <h2>Replicated</h2>
-        <p class="with">Software Engineer, AI <span class="year">2026–present</span></p>
-        <p>
-          Enterprise Portal: air-gap install and upgrade, SAML and authorization, and the path from
-          alpha to GA. Upstream k0s work (JSON Schema, kube-router boot when kube-proxy is off);
-          nominated as a reviewer.
-        </p>
-      </div>
-    </article>
-  </main>
-
-  <footer>
-    <p>Active TS/SCI with Full Scope Polygraph. M.S. Computer Science, Naval Postgraduate School.</p>
-    <p class="small">This site is a record of work, not a product catalog.</p>
-  </footer>
+    </section>
+  </div>
 </body>
 </html>
