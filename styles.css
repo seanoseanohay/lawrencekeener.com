@@ -32,11 +32,19 @@ header {
   border-bottom: 1px solid var(--line);
 }
 
+.who { display: flex; flex-direction: column; gap: 4px; }
+
 .name {
   font-family: Georgia, "Iowan Old Style", Palatino, serif;
   font-size: 22px;
   color: var(--text);
   text-decoration: none;
+}
+
+.clearance {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
 }
 
 nav {
