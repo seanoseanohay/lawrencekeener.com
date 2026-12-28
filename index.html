@@ -3,124 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lawrence Keener — Work</title>
-  <meta name="description" content="Selected work by Lawrence Keener: identity, access, and audit systems." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <title>Lawrence Keener</title>
+  <meta name="description" content="Lawrence Keener — identity and infrastructure." />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&f[]=cabinet-grotesk@700,800&display=swap" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="atmosphere" aria-hidden="true"></div>
-  <div class="grain" aria-hidden="true"></div>
+  <header class="top">
+    <p class="name">Lawrence Keener</p>
+    <nav>
+      <a href="mailto:lawrencekeener@gmail.com">Email</a>
+      <a href="https://github.com/seanoseanohay">GitHub</a>
+      <a href="Lawrence_Keener.pdf">PDF</a>
+    </nav>
+  </header>
 
-  <a class="skip" href="#work">Skip to work</a>
+  <p class="intro">Identity, access, infrastructure.</p>
 
-  <div class="shell">
-    <aside class="rail">
-      <p class="file">Selected work</p>
-      <h1>
-        <span class="given">Lawrence</span>
-        <span class="family">Keener</span>
-      </h1>
-      <p class="role">Identity, access, and the audit trail</p>
-      <p class="badge">TS/SCI · Full Scope Polygraph</p>
-      <nav class="contact" aria-label="Contact">
-        <a href="mailto:lawrencekeener@gmail.com">Email</a>
-        <a href="tel:+18315789400">Phone</a>
-        <a href="https://github.com/seanoseanohay">GitHub</a>
-        <a class="pdf" href="Lawrence_Keener.pdf">Résumé PDF</a>
-      </nav>
-    </aside>
+  <ol class="works">
+    <li>
+      <div class="row">
+        <h2>Cephi</h2>
+        <span class="year">2026</span>
+      </div>
+      <p>With <a href="https://github.com/ianzepp">Ian Zepp</a>. A gateway in front of MCP servers: who can call which tool, then an audit trail of the call. Prototype, not a live product.</p>
+    </li>
+    <li>
+      <div class="row">
+        <h2>Enterprise Portal</h2>
+        <span class="year">2026</span>
+      </div>
+      <p>Replicated. Air-gap install and upgrade, SAML, authorization. Took the product from alpha to GA.</p>
+    </li>
+    <li>
+      <div class="row">
+        <h2>k0s</h2>
+        <span class="year">2026</span>
+      </div>
+      <p>Upstream Kubernetes distribution. JSON Schema for the cluster spec, kube-router boot when kube-proxy is off. Nominated as a reviewer.</p>
+    </li>
+    <li>
+      <div class="row">
+        <h2>SessionWeaver</h2>
+        <span class="year">2025</span>
+      </div>
+      <p>Mac app for therapists. Transcripts stay on the machine: on-device models, SQLCipher, an audit log of PHI access.</p>
+    </li>
+    <li>
+      <div class="row">
+        <h2>OAuth2</h2>
+        <span class="year">2022–2024</span>
+      </div>
+      <p>Amazon. Server-side OAuth2 used across the application portfolio.</p>
+    </li>
+  </ol>
 
-    <main id="work">
-      <p class="summary">
-        Systems that decide who can reach what, then write down what happened.
-        Gateway, portal, cluster, and on-device work.
-      </p>
-
-      <section>
-        <p class="sec">Work</p>
-
-        <article class="piece" id="cephi">
-          <div class="meta">
-            <h2>Cephi</h2>
-            <p class="when">2026</p>
-          </div>
-          <p class="pos">With <a href="https://github.com/ianzepp">Ian Zepp</a></p>
-          <p class="tags"><span>RBAC</span><span>Audit</span><span>MCP</span></p>
-          <p class="copy">
-            We built an identity-aware gateway in front of MCP servers. The problem
-            was the same as any access product: authenticate the caller, decide which
-            agent may invoke which tool, inspect the call, and keep an audit chain.
-            Fortress sat on the wire. Scath scanned servers before they were attached.
-            Working architecture and prototype — not a live SaaS.
-          </p>
-        </article>
-
-        <article class="piece">
-          <div class="meta">
-            <h2>Enterprise Portal</h2>
-            <p class="when">2026</p>
-          </div>
-          <p class="pos">Replicated</p>
-          <p class="tags"><span>SAML</span><span>Air-gap</span><span>Kubernetes</span></p>
-          <p class="copy">
-            Customer-facing control plane for installing and upgrading software into
-            air-gapped clusters. Took the product from alpha/beta to GA: KOTS and kURL
-            install paths, SAML and authorization, instance identity, channel-scoped
-            content, and proxy-registry egress tracking as a billed feature.
-          </p>
-        </article>
-
-        <article class="piece">
-          <div class="meta">
-            <h2 class="code">k0s</h2>
-            <p class="when">2026</p>
-          </div>
-          <p class="pos">Upstream · nominated reviewer</p>
-          <p class="tags"><span>Kubernetes</span><span>CNCF</span></p>
-          <p class="copy">
-            Open-source Kubernetes distribution. JSON Schema for the cluster spec,
-            and a kube-router boot fix when kube-proxy is off. Nominated to the
-            reviewer roster; merge of that status is pending.
-          </p>
-        </article>
-
-        <article class="piece">
-          <div class="meta">
-            <h2>SessionWeaver</h2>
-            <p class="when">2025</p>
-          </div>
-          <p class="pos">Mac app</p>
-          <p class="tags"><span>PHI</span><span>On-device</span><span>Audit</span></p>
-          <p class="copy">
-            Therapy sessions stay on the machine. On-device transcription and clinical
-            drafts, SQLCipher at rest, an audit log of PHI access. Nothing in the
-            clinical path is sent to a cloud model.
-          </p>
-        </article>
-
-        <article class="piece">
-          <div class="meta">
-            <h2>OAuth2 platform</h2>
-            <p class="when">2022 — 2024</p>
-          </div>
-          <p class="pos">Amazon</p>
-          <p class="tags"><span>OAuth2</span><span>Identity</span></p>
-          <p class="copy">
-            Server-side OAuth2 used across Amazon’s application portfolio: who may
-            obtain a token, for which app, and under which grant. Also closed a defect
-            that prevented six-figure annual loss and cut AWS spend.
-          </p>
-        </article>
-      </section>
-
-      <p class="aside-note">
-        M.S. Computer Science, Naval Postgraduate School. Currently at Replicated.
-        The PDF is the employment record; this page is the work.
-      </p>
-    </main>
-  </div>
+  <footer>
+    <p>TS/SCI with Full Scope Polygraph. M.S. Computer Science, Naval Postgraduate School. Currently at Replicated.</p>
+  </footer>
 </body>
 </html>
