@@ -35,7 +35,7 @@
         <h3>Cephi</h3>
         <span>2026</span>
       </div>
-      <p class="meta">Co-founder, with <a href="https://ianzepp.dev/">Ian Zepp</a></p>
+      <p class="meta">Founder, with <a href="https://ianzepp.dev/">Ian Zepp</a></p>
       <p>Scath scanned MCP servers: map tools, attempt attacks, replay confirmed findings. Thirteen-plus servers; cross-server attack chains. Fortress enforced policy on the wire. Prototype, not a live product.</p>
     </article>
 
@@ -45,7 +45,7 @@
         <span>2026</span>
       </div>
       <p class="meta">Replicated</p>
-      <p>Air-gap install and upgrade for Kubernetes clusters. Took the product from alpha to GA: KOTS and kURL, SAML and authorization, instance identity, proxy-registry egress tracking as a billed feature.</p>
+      <p>Air-gap install and upgrade for Kubernetes clusters. KOTS and kURL for general availability, SAML and authorization, registry egress reporting for vendors.</p>
     </article>
 
     <article>
@@ -72,7 +72,7 @@
         <span>2022–2024</span>
       </div>
       <p class="meta">Amazon</p>
-      <p>Server-side OAuth2 used across the application portfolio. Closed a defect that prevented six-figure annual loss and reduced AWS spend.</p>
+      <p>Server-side OAuth2 adopted by Multi-Channel Fulfillment. Caught a defect giving away paid services in two countries. Cut AWS spend 10–20%.</p>
     </article>
   </section>
 
@@ -85,17 +85,17 @@
         <span>May 2026 – Present</span>
       </div>
       <ul>
-        <li>Helped take Enterprise Portal, a self-service portal for software vendors' customers, from alpha to general availability. Built install and upgrade flows for KOTS and kURL, including air-gapped environments.</li>
-        <li>Within two months of joining, built registry egress reporting with usage totals, per-image tracking and threshold alerts, extending existing per-customer tracking.</li>
-        <li>Improved the portal's AI documentation assistant by ranking content by relevance and linking answers to the right product version.</li>
-        <li>Strengthened portal security with rate limits on public endpoints, tighter sign-in checks and release-channel content restrictions.</li>
-        <li>Contributed upstream to k0s, including a fix for a kube-router boot failure when kube-proxy is disabled. Nominated as a reviewer.</li>
+        <li>Built the KOTS and kURL install and upgrade flows for Enterprise Portal's general availability release, including support for air-gapped environments.</li>
+        <li>Delivered registry egress reporting within two months of joining, giving software vendors usage totals, per-image tracking and threshold alerts.</li>
+        <li>Hardened portal security with rate-limited public endpoints, stricter sign-in enforcement and content isolated by release channel.</li>
+        <li>Improved the portal's AI documentation assistant with relevance-ranked context and version-specific links.</li>
+        <li>Fixed a kube-router boot failure in the open-source k0s Kubernetes distribution; nominated as a project reviewer.</li>
       </ul>
     </article>
 
     <article class="job">
       <div class="row">
-        <h3>Cephalopodic <em>Co-founder</em></h3>
+        <h3>Cephalopodic <em>Founder</em></h3>
         <span>2026</span>
       </div>
       <ul>
@@ -122,8 +122,9 @@
         <span>2022 – 2024</span>
       </div>
       <ul>
-        <li>Planned, designed and built the server side of an OAuth2 platform adopted by the Multi-Channel Fulfillment (MCF) organization.</li>
-        <li>Found and fixed a defect, preventing $100K+ in annual losses; reduced AWS spend by 10–20%.</li>
+        <li>Designed and built the server side of an OAuth2 platform, from planning through delivery, that restricted customer data to authorized callers. Adopted by the Multi-Channel Fulfillment organization.</li>
+        <li>Caught and fixed a defect giving away paid services by default in two countries, preventing an estimated $100K+ in annual losses and a wider rollout of the error.</li>
+        <li>Cut AWS spend 10–20% by replacing services and retiring unused ones.</li>
       </ul>
     </article>
 
@@ -133,18 +134,35 @@
         <span>2015 – 2022, 2024 – 2026</span>
       </div>
       <ul>
-        <li>Built monitoring for SLURM high-performance computing clusters with Prometheus and Grafana.</li>
-        <li>Diagnosed and resolved out-of-memory failures and drained nodes on SLURM clusters.</li>
-        <li>Made GitLab data ingestion 10× faster.</li>
-        <li>Built anomaly-detection pipelines and a modular ASN.1 parser in Python and C++; mentored junior engineers.</li>
+        <li>Built Prometheus and Grafana monitoring for SLURM-based systems, used daily across a 12-person office. Automated work previously done by a senior principal engineer and became the office's standard for tracking its other products.</li>
+        <li>Accelerated SLURM-based processing pipelines by about 10×, measured by job run times.</li>
+        <li>Trained engineers on Unix, SLURM, monitoring, the codebase and shipping changes; gave talks on system design and engineering practices.</li>
+        <li>Diagnosed and resolved out-of-memory failures and SLURM node drains.</li>
+        <li>Developed anomaly-detection pipelines and a modular ASN.1 parser in Python and C++.</li>
       </ul>
+    </article>
+
+    <article class="job">
+      <div class="row">
+        <h3>Keener Apps</h3>
+        <span>2011 – 2022</span>
+      </div>
+      <ul>
+        <li>Published 10+ Android apps with 50,000+ total downloads, plus educational iOS games.</li>
+      </ul>
+    </article>
+
+    <article class="job">
+      <div class="row">
+        <h3>U.S. Army <em>Arabic Cryptologic Voice Interceptor</em></h3>
+      </div>
     </article>
 
   </section>
 
   <footer>
     <p><strong>M.S. Computer Science</strong>, Naval Postgraduate School, 2015. Outstanding Thesis Award: Evaluating the Generality and Limits of Blind Return-Oriented Programming Attacks. <strong>B.S. Computer Science</strong>, CSU Monterey Bay, 2011.</p>
-    <p>Go, TypeScript, Python, Java, React, C/C++, SQL. Kubernetes, Helm, KOTS, kURL, AWS, SAML, OAuth2.</p>
+    <p>Go, TypeScript, Python, Java, JavaScript (React), Swift (SwiftUI), C/C++, SQL. Kubernetes, Helm, KOTS, kURL, AWS, Docker, SAML, OAuth2, Grafana, Prometheus, SLURM, llama.cpp.</p>
   </footer>
 </body>
 </html>
