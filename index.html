@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lawrence Keener</title>
-  <meta name="description" content="Lawrence Keener — Senior Software Engineer. Identity, infrastructure, and security. Active TS/SCI with Full Scope Polygraph." />
+  <title>Lawrence Keener — Work</title>
+  <meta name="description" content="Selected work by Lawrence Keener: identity, access, and audit systems." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -18,121 +18,108 @@
 
   <div class="shell">
     <aside class="rail">
-      <p class="file">LK / 2026</p>
+      <p class="file">Selected work</p>
       <h1>
         <span class="given">Lawrence</span>
         <span class="family">Keener</span>
       </h1>
-      <p class="role">Senior Software Engineer</p>
+      <p class="role">Identity, access, and the audit trail</p>
       <p class="badge">TS/SCI · Full Scope Polygraph</p>
       <nav class="contact" aria-label="Contact">
         <a href="mailto:lawrencekeener@gmail.com">Email</a>
         <a href="tel:+18315789400">Phone</a>
         <a href="https://github.com/seanoseanohay">GitHub</a>
-        <a class="pdf" href="Lawrence_Keener.pdf">PDF</a>
+        <a class="pdf" href="Lawrence_Keener.pdf">Résumé PDF</a>
       </nav>
     </aside>
 
     <main id="work">
       <p class="summary">
-        Fifteen years on identity, infrastructure, and security systems — Kubernetes
-        delivery at Replicated, an MCP access gateway built with Ian Zepp, OAuth2 at
-        Amazon, HPC telemetry at MRSL.
+        Systems that decide who can reach what, then write down what happened.
+        Gateway, portal, cluster, and on-device work.
       </p>
 
       <section>
-        <p class="sec">Experience</p>
+        <p class="sec">Work</p>
 
-        <article class="job">
-          <div class="meta">
-            <h2>Replicated</h2>
-            <p class="when">May 2026 — Present</p>
-          </div>
-          <p class="pos">Software Engineer, AI</p>
-          <ul>
-            <li>Took Enterprise Portal from alpha/beta to GA — KOTS and kURL install, upgrade, air-gap.</li>
-            <li>Shipped proxy-registry egress tracking and threshold alerts as a billed production feature.</li>
-            <li>Closed SAML domain-allowlist, channel-scoped content, instance identity, and public endpoint rate limits.</li>
-            <li>Nominated as a k0s reviewer; upstream JSON Schema and kube-router boot when kube-proxy is off.</li>
-          </ul>
-        </article>
-
-        <article class="job" id="cephi">
+        <article class="piece" id="cephi">
           <div class="meta">
             <h2>Cephi</h2>
             <p class="when">2026</p>
           </div>
           <p class="pos">With <a href="https://github.com/ianzepp">Ian Zepp</a></p>
-          <ul>
-            <li>We built an identity-aware gateway in front of MCP servers: who can call which tool, then an audit trail of every call.</li>
-            <li>Control plane handled authentication and RBAC. Fortress inspected MCP traffic, applied policy, and recorded the call. Scath scanned servers before they were attached.</li>
-            <li>Working architecture and prototype — not a production SaaS.</li>
-          </ul>
+          <p class="tags"><span>RBAC</span><span>Audit</span><span>MCP</span></p>
+          <p class="copy">
+            We built an identity-aware gateway in front of MCP servers. The problem
+            was the same as any access product: authenticate the caller, decide which
+            agent may invoke which tool, inspect the call, and keep an audit chain.
+            Fortress sat on the wire. Scath scanned servers before they were attached.
+            Working architecture and prototype — not a live SaaS.
+          </p>
         </article>
 
-        <article class="job">
+        <article class="piece">
           <div class="meta">
-            <h2>Amazon</h2>
-            <p class="when">2022 — 2024</p>
+            <h2>Enterprise Portal</h2>
+            <p class="when">2026</p>
           </div>
-          <p class="pos">Software Development Engineer II</p>
-          <ul>
-            <li>Designed the server-side OAuth2 platform securing access across Amazon’s application portfolio.</li>
-            <li>Fixed a defect that prevented $100K+ in annual losses; reduced AWS spend 10–20%.</li>
-          </ul>
+          <p class="pos">Replicated</p>
+          <p class="tags"><span>SAML</span><span>Air-gap</span><span>Kubernetes</span></p>
+          <p class="copy">
+            Customer-facing control plane for installing and upgrading software into
+            air-gapped clusters. Took the product from alpha/beta to GA: KOTS and kURL
+            install paths, SAML and authorization, instance identity, channel-scoped
+            content, and proxy-registry egress tracking as a billed feature.
+          </p>
         </article>
 
-        <article class="job">
+        <article class="piece">
           <div class="meta">
-            <h2>MRSL</h2>
-            <p class="when">2015 — 2022, 2024 — 2026</p>
+            <h2 class="code">k0s</h2>
+            <p class="when">2026</p>
           </div>
-          <p class="pos">Senior Software Engineer</p>
-          <ul>
-            <li>Built SLURM / Grafana / Prometheus telemetry; 10× GitLab ingestion; resolved OOM and drain states.</li>
-            <li>Anomaly-detection pipelines and a modular ASN.1 parser in Python/C++; mentored juniors.</li>
-          </ul>
+          <p class="pos">Upstream · nominated reviewer</p>
+          <p class="tags"><span>Kubernetes</span><span>CNCF</span></p>
+          <p class="copy">
+            Open-source Kubernetes distribution. JSON Schema for the cluster spec,
+            and a kube-router boot fix when kube-proxy is off. Nominated to the
+            reviewer roster; merge of that status is pending.
+          </p>
         </article>
 
-        <article class="job">
-          <div class="meta">
-            <h2>Keener Apps</h2>
-            <p class="when">2011 — 2022</p>
-          </div>
-          <p class="pos">Founder &amp; Lead Developer</p>
-          <ul>
-            <li>Published 10+ Android apps (LibGDX/Java), 50,000+ downloads; educational iOS games in Swift.</li>
-          </ul>
-        </article>
-      </section>
-
-      <section>
-        <p class="sec">Product</p>
-        <article class="job">
+        <article class="piece">
           <div class="meta">
             <h2>SessionWeaver</h2>
             <p class="when">2025</p>
           </div>
-          <p class="pos">Mac app · Keener Apps</p>
-          <ul>
-            <li>On-device therapy transcripts and clinical drafts, SQLCipher at rest, PHI access audit. The clinical path does not call a cloud model.</li>
-          </ul>
+          <p class="pos">Mac app</p>
+          <p class="tags"><span>PHI</span><span>On-device</span><span>Audit</span></p>
+          <p class="copy">
+            Therapy sessions stay on the machine. On-device transcription and clinical
+            drafts, SQLCipher at rest, an audit log of PHI access. Nothing in the
+            clinical path is sent to a cloud model.
+          </p>
+        </article>
+
+        <article class="piece">
+          <div class="meta">
+            <h2>OAuth2 platform</h2>
+            <p class="when">2022 — 2024</p>
+          </div>
+          <p class="pos">Amazon</p>
+          <p class="tags"><span>OAuth2</span><span>Identity</span></p>
+          <p class="copy">
+            Server-side OAuth2 used across Amazon’s application portfolio: who may
+            obtain a token, for which app, and under which grant. Also closed a defect
+            that prevented six-figure annual loss and cut AWS spend.
+          </p>
         </article>
       </section>
 
-      <section class="bottom">
-        <div>
-          <p class="sec">Education</p>
-          <p class="edu"><em>M.S. Computer Science</em>, Naval Postgraduate School, 2015</p>
-          <p class="thesis">Outstanding Thesis Award — Evaluating the Generality and Limits of Blind Return-Oriented Programming Attacks</p>
-          <p class="edu"><em>B.S. Computer Science</em>, CSU Monterey Bay, 2011</p>
-        </div>
-        <div>
-          <p class="sec">Stack</p>
-          <p class="stack"><span>Go</span><span>TypeScript</span><span>Python</span><span>Java</span><span>React</span><span>C/C++</span><span>SQL</span></p>
-          <p class="stack"><span>Kubernetes</span><span>Helm</span><span>KOTS</span><span>kURL</span><span>AWS</span><span>SAML</span><span>OAuth2</span></p>
-        </div>
-      </section>
+      <p class="aside-note">
+        M.S. Computer Science, Naval Postgraduate School. Currently at Replicated.
+        The PDF is the employment record; this page is the work.
+      </p>
     </main>
   </div>
 </body>

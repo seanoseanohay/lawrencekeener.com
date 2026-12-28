@@ -188,12 +188,10 @@ h1 {
   margin: 0 0 20px;
 }
 
-.job {
-  padding: 24px 0;
+.piece {
+  padding: 32px 0 36px;
   border-top: 1px solid var(--hair);
 }
-
-.job:first-of-type { border-top: 1px solid var(--hair); }
 
 .meta {
   display: flex;
@@ -205,10 +203,17 @@ h1 {
 h2 {
   margin: 0;
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 2rem;
+  font-size: 2.35rem;
   font-weight: 500;
   letter-spacing: -0.02em;
   line-height: 1;
+}
+
+h2.code {
+  font-family: "Azeret Mono", ui-monospace, monospace;
+  font-size: 1.55rem;
+  letter-spacing: 0.06em;
+  font-weight: 500;
 }
 
 .when {
@@ -220,7 +225,7 @@ h2 {
 }
 
 .pos {
-  margin: 8px 0 12px;
+  margin: 8px 0 0;
   color: var(--muted);
   font-size: 13px;
   font-weight: 500;
@@ -228,51 +233,37 @@ h2 {
 
 .pos a { color: var(--copper); }
 
-ul {
-  margin: 0;
-  padding: 0 0 0 18px;
-  max-width: 46rem;
-  color: #e2dbcf;
-}
-
-li { margin: 6px 0; }
-
-.bottom {
-  display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
-  gap: 40px;
-  margin-top: 36px;
-  padding-top: 8px;
-}
-
-.edu {
-  margin: 0 0 10px;
-  max-width: 36rem;
-}
-
-.thesis {
-  margin: -4px 0 16px;
-  color: var(--muted);
-  font-size: 13px;
-  max-width: 36rem;
-}
-
-.stack {
+.tags {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin: 0 0 12px;
+  margin: 14px 0 16px;
 }
 
-.stack span {
+.tags span {
   font-family: "Azeret Mono", ui-monospace, monospace;
-  font-size: 11px;
-  letter-spacing: 0.04em;
-  color: var(--text);
-  background: rgba(239, 232, 220, 0.05);
-  border: 1px solid var(--hair);
-  padding: 6px 10px;
-  border-radius: 999px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--copper);
+  border: 1px solid var(--copper-dim);
+  padding: 4px 8px;
+}
+
+.copy {
+  margin: 0;
+  max-width: 40rem;
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: #e2dbcf;
+}
+
+.aside-note {
+  margin: 40px 0 0;
+  max-width: 36rem;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.55;
 }
 
 @media (max-width: 860px) {
