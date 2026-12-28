@@ -10,13 +10,23 @@ python3 -m http.server 8765 --directory /Users/lawrencekeener/apps/lawrencekeene
 
 Open http://127.0.0.1:8765
 
-## Put it on lawrencekeener.com
+## Host
 
-Apex and www are still Namecheap parking. After a host exists:
+Public repo: https://github.com/seanoseanohay/lawrencekeener.com  
+GitHub Pages is on, custom domain `lawrencekeener.com`. Until Namecheap DNS is pointed, github.io redirects to the parked domain.
 
-1. Namecheap → Domain List → lawrencekeener.com → Advanced DNS
-2. Remove parking URL redirects
-3. GitHub Pages: CNAME `www` → `seanoseanohay.github.io`, and the A records GitHub publishes for the apex
-4. Railway: CNAME to the Railway hostname they give you
+## Namecheap DNS (you have to click this)
+
+Domain List → lawrencekeener.com → Advanced DNS. Delete parking URL Redirect records, then:
+
+| Type | Host | Value |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | seanoseanohay.github.io |
+
+Wait for DNS (often minutes, sometimes up to an hour). Then in the repo: Settings → Pages → Enforce HTTPS.
 
 Do not publish Cephi source from the private org with this site. This page is copy only.
